@@ -1,0 +1,28 @@
+.chartContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* горизонтальная линия уровня цены */
+.priceLevelLine {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 1px dashed #63e685;
+    opacity: 0.8;
+}
+
+/* зелёный бейдж справа */
+.priceLevelBadge {
+    position: absolute;
+    right: -10px;
+    transform: translateX(-4px);
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: #63e685;
+    color: #021105;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1;
+}
